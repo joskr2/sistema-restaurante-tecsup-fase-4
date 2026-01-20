@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ceviche",
+    "precio": 28.0,
+    "categoria": "Entrada",
+    "stock": 50,
+    "costo": 12.0,
+    "descripcion": "Pescado marinado en limón"
+  },
+  {
+    "id": 2,
+    "nombre": "Lomo Saltado",
+    "precio": 32.0,
+    "categoria": "Plato Principal",
+    "stock": 40,
+    "costo": 15.0,
+    "descripcion": "Lomo de res salteado con cebolla y tomate"
+  },
+  {
+    "id": 3,
+    "nombre": "Ají de Gallina",
+    "precio": 26.0,
+    "categoria": "Plato Principal",
+    "stock": 35,
+    "costo": 10.0,
+    "descripcion": "Pollo deshilachado en salsa de ají amarillo"
+  },
+  {
+    "id": 4,
+    "nombre": "Arroz con Pollo",
+    "precio": 22.0,
+    "categoria": "Plato Principal",
+    "stock": 45,
+    "costo": 8.0,
+    "descripcion": "Arroz verde con pollo"
+  },
+  {
+    "id": 5,
+    "nombre": "Pollo a la Brasa",
+    "precio": 38.0,
+    "categoria": "Plato Principal",
+    "stock": 30,
+    "costo": 16.0,
+    "descripcion": "Pollo horneado con especias"
+  },
+  {
+    "id": 6,
+    "nombre": "Inca Kola 500ml",
+    "precio": 6.0,
+    "categoria": "Bebida",
+    "stock": 100,
+    "costo": 2.0,
+    "descripcion": "Gaseosa peruana"
+  },
+  {
+    "id": 7,
+    "nombre": "Chicha Morada",
+    "precio": 8.0,
+    "categoria": "Bebida",
+    "stock": 80,
+    "costo": 2.5,
+    "descripcion": "Bebida de maíz morado"
+  },
+  {
+    "id": 8,
+    "nombre": "Pisco Sour",
+    "precio": 18.0,
+    "categoria": "Bebida",
+    "stock": 60,
+    "costo": 5.0,
+    "descripcion": "Cóctel nacional peruano"
+  },
+  {
+    "id": 9,
+    "nombre": "Suspiro Limeño",
+    "precio": 14.0,
+    "categoria": "Postre",
+    "stock": 40,
+    "costo": 4.0,
+    "descripcion": "Manjar blanco con merengue"
+  },
+  {
+    "id": 10,
+    "nombre": "Mazamorra Morada",
+    "precio": 12.0,
+    "categoria": "Postre",
+    "stock": 50,
+    "costo": 3.0,
+    "descripcion": "Postre de maíz morado con frutas"
+  },
+  {
+    "id": 11,
+    "nombre": "Causa Limeña",
+    "precio": 16.0,
+    "categoria": "Entrada",
+    "stock": 40,
+    "costo": 5.0,
+    "descripcion": "Puré de papa con relleno de pollo o atún"
+  },
+  {
+    "id": 12,
+    "nombre": "Anticuchos",
+    "precio": 20.0,
+    "categoria": "Entrada",
+    "stock": 35,
+    "costo": 7.0,
+    "descripcion": "Brochetas de corazón de res"
+  },
+  {
+    "id": 13,
+    "nombre": "Papas a la Huancaína",
+    "precio": 15.0,
+    "categoria": "Acompañamiento",
+    "stock": 60,
+    "costo": 4.0,
+    "descripcion": "Papas con salsa de ají"
+  },
+  {
+    "id": 14,
+    "nombre": "Arroz Chaufa",
+    "precio": 24.0,
+    "categoria": "Plato Principal",
+    "stock": 40,
+    "costo": 9.0,
+    "descripcion": "Arroz frito estilo chifa"
+  },
+  {
+    "id": 15,
+    "nombre": "Tacu Tacu",
+    "precio": 20.0,
+    "categoria": "Acompañamiento",
+    "stock": 40,
+    "costo": 6.0,
+    "descripcion": "Frejoles revueltos con arroz"
+  }
+]

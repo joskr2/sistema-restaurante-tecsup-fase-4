@@ -1,0 +1,15 @@
+# Requerimientos para el Sistema de Restaurante Fase 4
+
+## Dependencias de Python
+matplotlib>=3.5.0
+
+## Instalación
+pip install matplotlib
+
+## Estructura de archivos esperada:
+sistema_restaurante_fase4.py
+reportes/           # Carpeta para reportes exportados
+ventas.json         # Archivo de ventas (se crea automáticamente)
+inventario.json     # Archivo de inventario (se crea automáticamente)
+clientes.json       # Archivo de clientes (se crea automáticamente)
+backup.pkl          # Backup del sistema (opcional)
