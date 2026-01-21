@@ -4,7 +4,7 @@
     "nombre": "Ceviche",
     "precio": 28.0,
     "categoria": "Entrada",
-    "stock": 50,
+    "stock": 47,
     "costo": 12.0,
     "descripcion": "Pescado marinado en limón"
   },
@@ -130,7 +130,7 @@
     "nombre": "Tacu Tacu",
     "precio": 20.0,
     "categoria": "Acompañamiento",
-    "stock": 40,
+    "stock": 39,
     "costo": 6.0,
     "descripcion": "Frejoles revueltos con arroz"
   }

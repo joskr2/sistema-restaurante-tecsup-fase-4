@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "fecha": "2026-01-20 22:42:23",
+    "cliente": "Publico General",
+    "items": [
+      {
+        "id": 1,
+        "nombre": "Ceviche",
+        "cantidad": 2,
+        "precio_unitario": 28.0,
+        "subtotal": 56.0
+      },
+      {
+        "id": 15,
+        "nombre": "Tacu Tacu",
+        "cantidad": 1,
+        "precio_unitario": 20.0,
+        "subtotal": 20.0
+      },
+      {
+        "id": 1,
+        "nombre": "Ceviche",
+        "cantidad": 1,
+        "precio_unitario": 28.0,
+        "subtotal": 28.0
+      }
+    ],
+    "total": 104.0,
+    "estado": "Completado"
+  }
+]
