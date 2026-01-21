@@ -77,6 +77,17 @@ Ejecute el siguiente comando en la terminal:
 uv run src/main.py
 ```
 
+### Regenerar el entorno
+
+Si necesita regenerar el entorno virtual desde cero:
+
+```bash
+cd /Users/josue/Desktop/fase4
+rm -rf .venv
+uv sync
+uv run src/main.py
+```
+
 ## Guia de Uso
 
 Una vez iniciada la aplicación, puede navegar utilizando las flechas del teclado (arriba/abajo) y la tecla Enter para seleccionar opciones. No es necesario escribir números.
