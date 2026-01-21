@@ -14,10 +14,7 @@ from time import sleep
 import sys
 import os
 
-# --- AGREGA ESTAS 2 LÍNEAS AL PRINCIPIO ---
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
-# ------------------------------------------
-
 
 def realizar_pedido():
     carrito = []
